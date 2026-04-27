@@ -2,6 +2,8 @@
 
 A comprehensive web application for monitoring sugarcane health metrics including BRIX, POL, Purity, and Moisture levels with real-time updates and historical tracking.
 
+https://magenta-haupia-076afa.netlify.app/
+
 ## Features
 
 - User authentication (Register/Login)
